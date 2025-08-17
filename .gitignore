@@ -1,0 +1,11 @@
+/data
+/bin
+__pycache__
+venv
+.venv
+*.sqlite
+*.db
+*.ipynb
+*.txt
+.DS_Store
+*.csv
